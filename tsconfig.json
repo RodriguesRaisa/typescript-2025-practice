@@ -1,0 +1,16 @@
+{
+  
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    "module": "nodenext",
+    "target": "es6",
+    "lib": ["esnext"],
+    "types": ["node"],
+
+  },
+  "include":["src/**/*.ts"],
+  "exclude":["dist"]
+}
